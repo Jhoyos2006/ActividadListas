@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Gestor de Productos</string>
+    <string name="titulo_principal">Gestión de Productos</string>
+    <string name="ir_registro">Agregar Nuevo Producto</string>
+    <string name="ir_lista">Ver Productos Registrados</string>
+    <string name="registro_productos">Agregar Producto</string>
+    <string name="lista_productos">Productos Registrados</string>
+    <string name="nombre_producto">Nombre del Artículo</string>
+    <string name="precio">Costo</string>
+    <string name="tipo_producto">Categoría del Producto</string>
+    <string name="registrar">Guardar Producto</string>
+    <string name="error_precio">Ingresa un costo válido (número mayor o igual a 0).</string>
+    <string name="error_nombre">El nombre del artículo no puede estar vacío.</string>
+    <string name="lista_vacia">Aún no has registrado productos. Presiona «Agregar Nuevo Producto» para comenzar.</string>
+</resources>
